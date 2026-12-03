@@ -31,8 +31,8 @@ export default {
             this.resultInfo.productId = res.data.productId;
           }
         })
-        .catch(err => {
-          console.log(2, err);
+        .catch(() => {
+          // ignore failed request
         });
     },
     logout() {
